@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NIBA | Port Perry Acoustic Labs</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;700&family=Instrument+Serif:italic@0;1&display=swap" rel="stylesheet">
+    <style>
+        body { 
+            background: #0a0a0c; 
+            color: white; 
+            font-family: 'Plus Jakarta Sans', sans-serif; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            min-height: 100vh;
+            margin: 0;
+            overflow: hidden;
+        }
+        .serif { font-family: 'Instrument Serif', serif; }
+        .bg-glow {
+            position: absolute;
+            width: 300px; height: 300px;
+            background: rgba(251, 191, 36, 0.1);
+            filter: blur(100px);
+            z-index: 0;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(20px);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .glass-card:hover {
+            background: rgba(255, 255, 255, 0.07);
+            transform: translateY(-5px);
+            border-color: rgba(251, 191, 36, 0.3);
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-glow"></div>
+    
+    <div class="relative z-10 w-full max-w-md px-6 text-center">
+        <img src="https://mikestamper2017-design.github.io/NIBA/og-image.jpg" class="w-24 h-24 rounded-full mx-auto mb-6 border-2 border-white/10 shadow-2xl object-cover">
+        <h1 class="serif text-5xl italic mb-2">NIBA</h1>
+        <p class="text-[10px] tracking-[0.4em] uppercase text-white/40 mb-12 font-bold">Port Perry Acoustic Labs</p>
+
+        <div class="flex flex-col gap-4">
+            
+            <a href="https://mikestamper2017-design.github.io/NIBA/#trial" class="glass-card p-6 rounded-[30px] flex items-center justify-between group">
+                <div class="text-left">
+                    <h3 class="text-white font-bold tracking-wide">The Active Canopy</h3>
+                    <p class="text-[11px] text-white/50 italic">Adaptive rain & frequency masking</p>
+                </div>
+                <span class="text-xl group-hover:translate-x-1 transition-transform">→</span>
+            </a>
+
+            <a href="https://mikestamper2017-design.github.io/NIBA-HIVE/" class="glass-card p-6 rounded-[30px] flex items-center justify-between group">
+                <div class="text-left">
+                    <h3 class="text-amber-400 font-bold tracking-wide">The Hive Resonance</h3>
+                    <p class="text-[11px] text-amber-100/40 italic">200Hz biological bee frequency</p>
+                </div>
+                <span class="text-amber-400 text-xl group-hover:translate-x-1 transition-transform">→</span>
+            </a>
+
+            <a href="https://buymeacoffee.com/niba" target="_blank" class="mt-8 py-4 px-8 border border-white/10 rounded-full text-[10px] uppercase tracking-[0.3em] font-bold text-white/60 hover:text-white hover:bg-white/5 transition-all">
+                Support the Colony
+            </a>
+
+        </div>
+
+        <p class="mt-16 text-[9px] tracking-[0.5em] text-white/20 uppercase font-bold italic">&copy; 2026 NIBA APITHERAPY</p>
+    </div>
+</body>
+</html>
